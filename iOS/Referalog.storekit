@@ -1,0 +1,29 @@
+{
+  "identifier": "referalog",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "2.99",
+      "familyShareable": false,
+      "internalID": "referalog_pro",
+      "localizations": [
+        {
+          "description": "Referral leaderboard and reward-payout tracking",
+          "displayName": "Referalog Pro",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "referalog_pro",
+      "referenceName": "Referalog Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_askToBuyEnabled": false
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}
